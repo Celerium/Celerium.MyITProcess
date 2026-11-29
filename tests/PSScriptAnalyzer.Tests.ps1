@@ -101,7 +101,20 @@ param (
             ExcludeRule = 'PSUseSingularNouns', 'PSAvoidUsingConvertToSecureStringWithPlainText', 'PSAvoidUsingPlainTextForPassword', 'PSAvoidUsingUsernameAndPasswordParams'
             Severity    = 'Warning', 'Error'
         }
-        $AnalyzerResults = @(Invoke-ScriptAnalyzer @AnalyzerParams)
+
+        # PSScriptAnalyzer can intermittently throw 'Collection was modified; enumeration operation may not execute'
+        # on its first run on a fresh Windows PowerShell 5.1 session (seen on GitHub runners), so retry before failing
+        $MaxAttempts = 3
+        for ($Attempt = 1; $Attempt -le $MaxAttempts; $Attempt++) {
+            try {
+                $AnalyzerResults = @(Invoke-ScriptAnalyzer @AnalyzerParams -ErrorAction Stop)
+                break
+            }
+            catch {
+                if ($Attempt -eq $MaxAttempts) { throw }
+                Start-Sleep -Seconds 2
+            }
+        }
 
     }
 
