@@ -5,3 +5,13 @@ All notable changes to this module are listed here, newest first
 A new entry is added automatically by the `Changelog` GitHub workflow when a release is published
 
 <!-- releases -->
+
+## [1.0.0](https://github.com/Celerium/Celerium.MyITProcess/releases/tag/1.0.0) - 2026-11-29
+
+### What's Changed
+* Initial commit by @Celerium in https://github.com/Celerium/Celerium.MyITProcess/pull/1
+
+### New Contributors
+* @Celerium made their first contribution in https://github.com/Celerium/Celerium.MyITProcess/pull/1
+
+**Full Changelog**: https://github.com/Celerium/Celerium.MyITProcess/commits/1.0.0
