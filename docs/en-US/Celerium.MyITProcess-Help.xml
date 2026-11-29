@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<helpItems xmlns:command="http://schemas.microsoft.com/maml/dev/command/2004/10" xmlns:dev="http://schemas.microsoft.com/maml/dev/2004/10" xmlns:maml="http://schemas.microsoft.com/maml/2004/10" schema="maml" xmlns="http://msh">
+<helpItems xmlns:maml="http://schemas.microsoft.com/maml/2004/10" xmlns:command="http://schemas.microsoft.com/maml/dev/command/2004/10" xmlns:dev="http://schemas.microsoft.com/maml/dev/2004/10" schema="maml" xmlns="http://msh">
   <command:command>
     <command:details>
       <command:name>Add-MyITProcessAPIKey</command:name>
@@ -22,7 +22,7 @@ MyITProcess API keys are created in MyITProcess
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Add-MyITProcessAPIKey</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>ApiKey</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -33,7 +33,7 @@ MyITProcess API keys are created in MyITProcess
       </command:syntaxItem>
       <command:syntaxItem>
         <maml:name>Add-MyITProcessAPIKey</maml:name>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="true" variableLength="false" globbing="false">
+        <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>ApiKeySecureString</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">securestring</command:parameterValue>
@@ -44,7 +44,7 @@ MyITProcess API keys are created in MyITProcess
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="true (ByValue)" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="true (ByValue)" position="0" aliases="none">
         <maml:name>ApiKey</maml:name>
         <maml:description>
           <maml:para>Defines your API key as plain text</maml:para>
@@ -56,7 +56,7 @@ you to enter the API key which will be stored as a SecureString</maml:para>
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="true" variableLength="false" globbing="false">
+      <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>ApiKeySecureString</maml:name>
         <maml:description>
           <maml:para>Input a SecureString object containing the API key</maml:para>
@@ -166,7 +166,7 @@ is also accepted</maml:para>
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Add-MyITProcessBaseURI</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>BaseURI</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -177,7 +177,7 @@ is also accepted</maml:para>
       </command:syntaxItem>
       <command:syntaxItem>
         <maml:name>Add-MyITProcessBaseURI</maml:name>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="true" variableLength="false" globbing="false">
+        <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>DataCenter</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -188,7 +188,7 @@ is also accepted</maml:para>
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="true (ByValue)" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="true (ByValue)" position="0" aliases="none">
         <maml:name>BaseURI</maml:name>
         <maml:description>
           <maml:para>Sets the base URI for the MyITProcess API connection</maml:para>
@@ -200,7 +200,7 @@ is also accepted</maml:para>
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="true" variableLength="false" globbing="false">
+      <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>DataCenter</maml:name>
         <maml:description>
           <maml:para>Defines the data center to use, which sets a predefined base URI</maml:para>
@@ -307,7 +307,7 @@ Conversion rules:
     <command:syntax>
       <command:syntaxItem>
         <maml:name>ConvertTo-MyITProcessQueryString</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>UriFilter</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">hashtable</command:parameterValue>
@@ -315,7 +315,7 @@ Conversion rules:
             <maml:name>System.Collections.Hashtable</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="1" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="1" aliases="none">
           <maml:name>MultiValueParameter</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string[]</command:parameterValue>
@@ -326,7 +326,7 @@ Conversion rules:
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="1" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="1" aliases="none">
         <maml:name>MultiValueParameter</maml:name>
         <maml:description>
           <maml:para>Defines the names of the UriFilter keys that must be sent as repeated
@@ -337,7 +337,7 @@ key\value pairs instead of a comma separated list</maml:para>
           <maml:name>System.String[]</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="true (ByValue)" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="true (ByValue)" position="0" aliases="none">
         <maml:name>UriFilter</maml:name>
         <maml:description>
           <maml:para>Hashtable of query string parameters</maml:para>
@@ -435,7 +435,7 @@ On Linux &amp; macOS the SecureString is NOT encrypted, it is recommended to use
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Export-MyITProcessModuleSettings</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="MyITProcessConfPath" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="MyITProcessConfPath">
           <maml:name>MyITProcessConfigPath</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -443,7 +443,7 @@ On Linux &amp; macOS the SecureString is NOT encrypted, it is recommended to use
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="1" aliases="MyITProcessConfFile" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="1" aliases="MyITProcessConfFile">
           <maml:name>MyITProcessConfigFile</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -454,7 +454,7 @@ On Linux &amp; macOS the SecureString is NOT encrypted, it is recommended to use
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="1" aliases="MyITProcessConfFile" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="1" aliases="MyITProcessConfFile">
         <maml:name>MyITProcessConfigFile</maml:name>
         <maml:description>
           <maml:para>Define the name of the MyITProcess configuration file</maml:para>
@@ -466,7 +466,7 @@ On Linux &amp; macOS the SecureString is NOT encrypted, it is recommended to use
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="0" aliases="MyITProcessConfPath" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="MyITProcessConfPath">
         <maml:name>MyITProcessConfigPath</maml:name>
         <maml:description>
           <maml:para>Define the location to store the MyITProcess configuration file</maml:para>
@@ -545,7 +545,7 @@ By default the API key is returned as a SecureString</maml:para>
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Get-MyITProcessAPIKey</maml:name>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>AsPlainText</maml:name>
           <maml:description />
           <dev:type>
@@ -555,7 +555,7 @@ By default the API key is returned as a SecureString</maml:para>
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>AsPlainText</maml:name>
         <maml:description>
           <maml:para>Decrypt and return the API key in plain text</maml:para>
@@ -625,7 +625,7 @@ the global variable</maml:para>
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Get-MyITProcessBaseURI</maml:name>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>AndApiUri</maml:name>
           <maml:description />
           <dev:type>
@@ -635,7 +635,7 @@ the global variable</maml:para>
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>AndApiUri</maml:name>
         <maml:description>
           <maml:para>Also include the default API path (/public-api/v1)</maml:para>
@@ -704,7 +704,7 @@ Get-MyITProcessBaseURI -AndApiUri
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Get-MyITProcessClient</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>FilterField</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -712,7 +712,7 @@ Get-MyITProcessBaseURI -AndApiUri
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="1" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="1" aliases="none">
           <maml:name>FilterPredicate</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -720,7 +720,7 @@ Get-MyITProcessBaseURI -AndApiUri
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="2" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="2" aliases="none">
           <maml:name>FilterCondition</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -728,7 +728,7 @@ Get-MyITProcessBaseURI -AndApiUri
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="3" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="3" aliases="none">
           <maml:name>FilterOperator</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -736,7 +736,7 @@ Get-MyITProcessBaseURI -AndApiUri
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="4" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="4" aliases="none">
           <maml:name>QueryFilter</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">hashtable[]</command:parameterValue>
@@ -744,7 +744,7 @@ Get-MyITProcessBaseURI -AndApiUri
             <maml:name>System.Collections.Hashtable[]</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="5" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="5" aliases="none">
           <maml:name>SortField</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -752,7 +752,7 @@ Get-MyITProcessBaseURI -AndApiUri
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="6" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="6" aliases="none">
           <maml:name>SortDirection</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -760,7 +760,7 @@ Get-MyITProcessBaseURI -AndApiUri
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="7" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="7" aliases="none">
           <maml:name>SortingRule</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">hashtable[]</command:parameterValue>
@@ -768,7 +768,7 @@ Get-MyITProcessBaseURI -AndApiUri
             <maml:name>System.Collections.Hashtable[]</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="8" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="8" aliases="none">
           <maml:name>Page</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">long</command:parameterValue>
@@ -776,7 +776,7 @@ Get-MyITProcessBaseURI -AndApiUri
             <maml:name>System.Int64</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="9" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="9" aliases="none">
           <maml:name>PageSize</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">long</command:parameterValue>
@@ -784,14 +784,14 @@ Get-MyITProcessBaseURI -AndApiUri
             <maml:name>System.Int64</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>AllResults</maml:name>
           <maml:description />
           <dev:type>
             <maml:name>System.Management.Automation.SwitchParameter</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Raw</maml:name>
           <maml:description />
           <dev:type>
@@ -801,7 +801,7 @@ Get-MyITProcessBaseURI -AndApiUri
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>AllResults</maml:name>
         <maml:description>
           <maml:para>Returns all items from the endpoint by requesting every page of the results</maml:para>
@@ -811,7 +811,7 @@ Get-MyITProcessBaseURI -AndApiUri
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="2" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="2" aliases="none">
         <maml:name>FilterCondition</maml:name>
         <maml:description>
           <maml:para>The value to compare the field with</maml:para>
@@ -821,7 +821,7 @@ Get-MyITProcessBaseURI -AndApiUri
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
         <maml:name>FilterField</maml:name>
         <maml:description>
           <maml:para>Filter by a field of the returned items</maml:para>
@@ -835,7 +835,7 @@ Get-MyITProcessBaseURI -AndApiUri
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="3" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="3" aliases="none">
         <maml:name>FilterOperator</maml:name>
         <maml:description>
           <maml:para>How the filter is combined with the filters defined by -QueryFilter</maml:para>
@@ -848,7 +848,7 @@ Get-MyITProcessBaseURI -AndApiUri
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="1" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="1" aliases="none">
         <maml:name>FilterPredicate</maml:name>
         <maml:description>
           <maml:para>The predicate (operator) used to compare the field with the condition</maml:para>
@@ -862,7 +862,7 @@ Get-MyITProcessBaseURI -AndApiUri
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="8" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="8" aliases="none">
         <maml:name>Page</maml:name>
         <maml:description>
           <maml:para>Defines the page number to return</maml:para>
@@ -873,7 +873,7 @@ Get-MyITProcessBaseURI -AndApiUri
           <maml:name>System.Int64</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="9" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="9" aliases="none">
         <maml:name>PageSize</maml:name>
         <maml:description>
           <maml:para>Defines the number of items to return with each page</maml:para>
@@ -885,7 +885,7 @@ Maximum value: 100</maml:para>
           <maml:name>System.Int64</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="4" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="4" aliases="none">
         <maml:name>QueryFilter</maml:name>
         <maml:description>
           <maml:para>One or more query filters, each filter is a hashtable with the field, predicate, condition, &amp; operator keys</maml:para>
@@ -897,7 +897,7 @@ Maximum value: 100</maml:para>
           <maml:name>System.Collections.Hashtable[]</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>Raw</maml:name>
         <maml:description>
           <maml:para>Returns the full API response (page, pageSize, totalCount, &amp; items) instead of only the items</maml:para>
@@ -906,7 +906,7 @@ Maximum value: 100</maml:para>
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="6" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="6" aliases="none">
         <maml:name>SortDirection</maml:name>
         <maml:description>
           <maml:para>The direction to sort the field in</maml:para>
@@ -919,7 +919,7 @@ Maximum value: 100</maml:para>
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="5" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="5" aliases="none">
         <maml:name>SortField</maml:name>
         <maml:description>
           <maml:para>Sort by a field of the returned items</maml:para>
@@ -932,7 +932,7 @@ Maximum value: 100</maml:para>
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="7" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="7" aliases="none">
         <maml:name>SortingRule</maml:name>
         <maml:description>
           <maml:para>One or more sorting rules, each rule is a hashtable with the field &amp; direction keys</maml:para>
@@ -1040,7 +1040,7 @@ Get-MyITProcessClient -AllResults
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Get-MyITProcessFinding</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>FilterField</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -1048,7 +1048,7 @@ Get-MyITProcessClient -AllResults
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="1" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="1" aliases="none">
           <maml:name>FilterPredicate</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -1056,7 +1056,7 @@ Get-MyITProcessClient -AllResults
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="2" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="2" aliases="none">
           <maml:name>FilterCondition</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -1064,7 +1064,7 @@ Get-MyITProcessClient -AllResults
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="3" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="3" aliases="none">
           <maml:name>FilterOperator</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -1072,7 +1072,7 @@ Get-MyITProcessClient -AllResults
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="4" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="4" aliases="none">
           <maml:name>QueryFilter</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">hashtable[]</command:parameterValue>
@@ -1080,7 +1080,7 @@ Get-MyITProcessClient -AllResults
             <maml:name>System.Collections.Hashtable[]</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="5" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="5" aliases="none">
           <maml:name>SortField</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -1088,7 +1088,7 @@ Get-MyITProcessClient -AllResults
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="6" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="6" aliases="none">
           <maml:name>SortDirection</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -1096,7 +1096,7 @@ Get-MyITProcessClient -AllResults
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="7" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="7" aliases="none">
           <maml:name>SortingRule</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">hashtable[]</command:parameterValue>
@@ -1104,7 +1104,7 @@ Get-MyITProcessClient -AllResults
             <maml:name>System.Collections.Hashtable[]</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="8" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="8" aliases="none">
           <maml:name>Page</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">long</command:parameterValue>
@@ -1112,7 +1112,7 @@ Get-MyITProcessClient -AllResults
             <maml:name>System.Int64</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="9" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="9" aliases="none">
           <maml:name>PageSize</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">long</command:parameterValue>
@@ -1120,14 +1120,14 @@ Get-MyITProcessClient -AllResults
             <maml:name>System.Int64</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>AllResults</maml:name>
           <maml:description />
           <dev:type>
             <maml:name>System.Management.Automation.SwitchParameter</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Raw</maml:name>
           <maml:description />
           <dev:type>
@@ -1137,7 +1137,7 @@ Get-MyITProcessClient -AllResults
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>AllResults</maml:name>
         <maml:description>
           <maml:para>Returns all items from the endpoint by requesting every page of the results</maml:para>
@@ -1147,7 +1147,7 @@ Get-MyITProcessClient -AllResults
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="2" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="2" aliases="none">
         <maml:name>FilterCondition</maml:name>
         <maml:description>
           <maml:para>The value to compare the field with</maml:para>
@@ -1157,7 +1157,7 @@ Get-MyITProcessClient -AllResults
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
         <maml:name>FilterField</maml:name>
         <maml:description>
           <maml:para>Filter by a field of the returned items</maml:para>
@@ -1171,7 +1171,7 @@ Get-MyITProcessClient -AllResults
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="3" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="3" aliases="none">
         <maml:name>FilterOperator</maml:name>
         <maml:description>
           <maml:para>How the filter is combined with the filters defined by -QueryFilter</maml:para>
@@ -1184,7 +1184,7 @@ Get-MyITProcessClient -AllResults
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="1" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="1" aliases="none">
         <maml:name>FilterPredicate</maml:name>
         <maml:description>
           <maml:para>The predicate (operator) used to compare the field with the condition</maml:para>
@@ -1198,7 +1198,7 @@ Get-MyITProcessClient -AllResults
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="8" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="8" aliases="none">
         <maml:name>Page</maml:name>
         <maml:description>
           <maml:para>Defines the page number to return</maml:para>
@@ -1209,7 +1209,7 @@ Get-MyITProcessClient -AllResults
           <maml:name>System.Int64</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="9" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="9" aliases="none">
         <maml:name>PageSize</maml:name>
         <maml:description>
           <maml:para>Defines the number of items to return with each page</maml:para>
@@ -1221,7 +1221,7 @@ Maximum value: 100</maml:para>
           <maml:name>System.Int64</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="4" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="4" aliases="none">
         <maml:name>QueryFilter</maml:name>
         <maml:description>
           <maml:para>One or more query filters, each filter is a hashtable with the field, predicate, condition, &amp; operator keys</maml:para>
@@ -1233,7 +1233,7 @@ Maximum value: 100</maml:para>
           <maml:name>System.Collections.Hashtable[]</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>Raw</maml:name>
         <maml:description>
           <maml:para>Returns the full API response (page, pageSize, totalCount, &amp; items) instead of only the items</maml:para>
@@ -1242,7 +1242,7 @@ Maximum value: 100</maml:para>
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="6" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="6" aliases="none">
         <maml:name>SortDirection</maml:name>
         <maml:description>
           <maml:para>The direction to sort the field in</maml:para>
@@ -1255,7 +1255,7 @@ Maximum value: 100</maml:para>
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="5" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="5" aliases="none">
         <maml:name>SortField</maml:name>
         <maml:description>
           <maml:para>Sort by a field of the returned items</maml:para>
@@ -1268,7 +1268,7 @@ Maximum value: 100</maml:para>
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="7" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="7" aliases="none">
         <maml:name>SortingRule</maml:name>
         <maml:description>
           <maml:para>One or more sorting rules, each rule is a hashtable with the field &amp; direction keys</maml:para>
@@ -1376,7 +1376,7 @@ Get-MyITProcessFinding -AllResults
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Get-MyITProcessInitiative</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>FilterField</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -1384,7 +1384,7 @@ Get-MyITProcessFinding -AllResults
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="1" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="1" aliases="none">
           <maml:name>FilterPredicate</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -1392,7 +1392,7 @@ Get-MyITProcessFinding -AllResults
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="2" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="2" aliases="none">
           <maml:name>FilterCondition</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -1400,7 +1400,7 @@ Get-MyITProcessFinding -AllResults
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="3" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="3" aliases="none">
           <maml:name>FilterOperator</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -1408,7 +1408,7 @@ Get-MyITProcessFinding -AllResults
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="4" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="4" aliases="none">
           <maml:name>QueryFilter</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">hashtable[]</command:parameterValue>
@@ -1416,7 +1416,7 @@ Get-MyITProcessFinding -AllResults
             <maml:name>System.Collections.Hashtable[]</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="5" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="5" aliases="none">
           <maml:name>SortField</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -1424,7 +1424,7 @@ Get-MyITProcessFinding -AllResults
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="6" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="6" aliases="none">
           <maml:name>SortDirection</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -1432,7 +1432,7 @@ Get-MyITProcessFinding -AllResults
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="7" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="7" aliases="none">
           <maml:name>SortingRule</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">hashtable[]</command:parameterValue>
@@ -1440,7 +1440,7 @@ Get-MyITProcessFinding -AllResults
             <maml:name>System.Collections.Hashtable[]</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="8" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="8" aliases="none">
           <maml:name>Page</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">long</command:parameterValue>
@@ -1448,7 +1448,7 @@ Get-MyITProcessFinding -AllResults
             <maml:name>System.Int64</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="9" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="9" aliases="none">
           <maml:name>PageSize</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">long</command:parameterValue>
@@ -1456,14 +1456,14 @@ Get-MyITProcessFinding -AllResults
             <maml:name>System.Int64</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>AllResults</maml:name>
           <maml:description />
           <dev:type>
             <maml:name>System.Management.Automation.SwitchParameter</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Raw</maml:name>
           <maml:description />
           <dev:type>
@@ -1473,7 +1473,7 @@ Get-MyITProcessFinding -AllResults
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>AllResults</maml:name>
         <maml:description>
           <maml:para>Returns all items from the endpoint by requesting every page of the results</maml:para>
@@ -1483,7 +1483,7 @@ Get-MyITProcessFinding -AllResults
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="2" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="2" aliases="none">
         <maml:name>FilterCondition</maml:name>
         <maml:description>
           <maml:para>The value to compare the field with</maml:para>
@@ -1493,7 +1493,7 @@ Get-MyITProcessFinding -AllResults
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
         <maml:name>FilterField</maml:name>
         <maml:description>
           <maml:para>Filter by a field of the returned items</maml:para>
@@ -1507,7 +1507,7 @@ Get-MyITProcessFinding -AllResults
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="3" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="3" aliases="none">
         <maml:name>FilterOperator</maml:name>
         <maml:description>
           <maml:para>How the filter is combined with the filters defined by -QueryFilter</maml:para>
@@ -1520,7 +1520,7 @@ Get-MyITProcessFinding -AllResults
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="1" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="1" aliases="none">
         <maml:name>FilterPredicate</maml:name>
         <maml:description>
           <maml:para>The predicate (operator) used to compare the field with the condition</maml:para>
@@ -1534,7 +1534,7 @@ Get-MyITProcessFinding -AllResults
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="8" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="8" aliases="none">
         <maml:name>Page</maml:name>
         <maml:description>
           <maml:para>Defines the page number to return</maml:para>
@@ -1545,7 +1545,7 @@ Get-MyITProcessFinding -AllResults
           <maml:name>System.Int64</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="9" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="9" aliases="none">
         <maml:name>PageSize</maml:name>
         <maml:description>
           <maml:para>Defines the number of items to return with each page</maml:para>
@@ -1557,7 +1557,7 @@ Maximum value: 100</maml:para>
           <maml:name>System.Int64</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="4" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="4" aliases="none">
         <maml:name>QueryFilter</maml:name>
         <maml:description>
           <maml:para>One or more query filters, each filter is a hashtable with the field, predicate, condition, &amp; operator keys</maml:para>
@@ -1569,7 +1569,7 @@ Maximum value: 100</maml:para>
           <maml:name>System.Collections.Hashtable[]</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>Raw</maml:name>
         <maml:description>
           <maml:para>Returns the full API response (page, pageSize, totalCount, &amp; items) instead of only the items</maml:para>
@@ -1578,7 +1578,7 @@ Maximum value: 100</maml:para>
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="6" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="6" aliases="none">
         <maml:name>SortDirection</maml:name>
         <maml:description>
           <maml:para>The direction to sort the field in</maml:para>
@@ -1591,7 +1591,7 @@ Maximum value: 100</maml:para>
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="5" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="5" aliases="none">
         <maml:name>SortField</maml:name>
         <maml:description>
           <maml:para>Sort by a field of the returned items</maml:para>
@@ -1604,7 +1604,7 @@ Maximum value: 100</maml:para>
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="7" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="7" aliases="none">
         <maml:name>SortingRule</maml:name>
         <maml:description>
           <maml:para>One or more sorting rules, each rule is a hashtable with the field &amp; direction keys</maml:para>
@@ -1712,7 +1712,7 @@ Get-MyITProcessInitiative -AllResults
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Get-MyITProcessMeeting</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>FilterField</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -1720,7 +1720,7 @@ Get-MyITProcessInitiative -AllResults
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="1" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="1" aliases="none">
           <maml:name>FilterPredicate</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -1728,7 +1728,7 @@ Get-MyITProcessInitiative -AllResults
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="2" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="2" aliases="none">
           <maml:name>FilterCondition</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -1736,7 +1736,7 @@ Get-MyITProcessInitiative -AllResults
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="3" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="3" aliases="none">
           <maml:name>FilterOperator</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -1744,7 +1744,7 @@ Get-MyITProcessInitiative -AllResults
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="4" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="4" aliases="none">
           <maml:name>QueryFilter</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">hashtable[]</command:parameterValue>
@@ -1752,7 +1752,7 @@ Get-MyITProcessInitiative -AllResults
             <maml:name>System.Collections.Hashtable[]</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="5" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="5" aliases="none">
           <maml:name>SortField</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -1760,7 +1760,7 @@ Get-MyITProcessInitiative -AllResults
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="6" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="6" aliases="none">
           <maml:name>SortDirection</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -1768,7 +1768,7 @@ Get-MyITProcessInitiative -AllResults
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="7" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="7" aliases="none">
           <maml:name>SortingRule</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">hashtable[]</command:parameterValue>
@@ -1776,7 +1776,7 @@ Get-MyITProcessInitiative -AllResults
             <maml:name>System.Collections.Hashtable[]</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="8" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="8" aliases="none">
           <maml:name>Page</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">long</command:parameterValue>
@@ -1784,7 +1784,7 @@ Get-MyITProcessInitiative -AllResults
             <maml:name>System.Int64</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="9" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="9" aliases="none">
           <maml:name>PageSize</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">long</command:parameterValue>
@@ -1792,14 +1792,14 @@ Get-MyITProcessInitiative -AllResults
             <maml:name>System.Int64</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>AllResults</maml:name>
           <maml:description />
           <dev:type>
             <maml:name>System.Management.Automation.SwitchParameter</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Raw</maml:name>
           <maml:description />
           <dev:type>
@@ -1809,7 +1809,7 @@ Get-MyITProcessInitiative -AllResults
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>AllResults</maml:name>
         <maml:description>
           <maml:para>Returns all items from the endpoint by requesting every page of the results</maml:para>
@@ -1819,7 +1819,7 @@ Get-MyITProcessInitiative -AllResults
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="2" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="2" aliases="none">
         <maml:name>FilterCondition</maml:name>
         <maml:description>
           <maml:para>The value to compare the field with</maml:para>
@@ -1829,7 +1829,7 @@ Get-MyITProcessInitiative -AllResults
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
         <maml:name>FilterField</maml:name>
         <maml:description>
           <maml:para>Filter by a field of the returned items</maml:para>
@@ -1843,7 +1843,7 @@ Get-MyITProcessInitiative -AllResults
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="3" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="3" aliases="none">
         <maml:name>FilterOperator</maml:name>
         <maml:description>
           <maml:para>How the filter is combined with the filters defined by -QueryFilter</maml:para>
@@ -1856,7 +1856,7 @@ Get-MyITProcessInitiative -AllResults
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="1" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="1" aliases="none">
         <maml:name>FilterPredicate</maml:name>
         <maml:description>
           <maml:para>The predicate (operator) used to compare the field with the condition</maml:para>
@@ -1870,7 +1870,7 @@ Get-MyITProcessInitiative -AllResults
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="8" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="8" aliases="none">
         <maml:name>Page</maml:name>
         <maml:description>
           <maml:para>Defines the page number to return</maml:para>
@@ -1881,7 +1881,7 @@ Get-MyITProcessInitiative -AllResults
           <maml:name>System.Int64</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="9" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="9" aliases="none">
         <maml:name>PageSize</maml:name>
         <maml:description>
           <maml:para>Defines the number of items to return with each page</maml:para>
@@ -1893,7 +1893,7 @@ Maximum value: 100</maml:para>
           <maml:name>System.Int64</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="4" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="4" aliases="none">
         <maml:name>QueryFilter</maml:name>
         <maml:description>
           <maml:para>One or more query filters, each filter is a hashtable with the field, predicate, condition, &amp; operator keys</maml:para>
@@ -1905,7 +1905,7 @@ Maximum value: 100</maml:para>
           <maml:name>System.Collections.Hashtable[]</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>Raw</maml:name>
         <maml:description>
           <maml:para>Returns the full API response (page, pageSize, totalCount, &amp; items) instead of only the items</maml:para>
@@ -1914,7 +1914,7 @@ Maximum value: 100</maml:para>
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="6" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="6" aliases="none">
         <maml:name>SortDirection</maml:name>
         <maml:description>
           <maml:para>The direction to sort the field in</maml:para>
@@ -1927,7 +1927,7 @@ Maximum value: 100</maml:para>
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="5" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="5" aliases="none">
         <maml:name>SortField</maml:name>
         <maml:description>
           <maml:para>Sort by a field of the returned items</maml:para>
@@ -1940,7 +1940,7 @@ Maximum value: 100</maml:para>
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="7" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="7" aliases="none">
         <maml:name>SortingRule</maml:name>
         <maml:description>
           <maml:para>One or more sorting rules, each rule is a hashtable with the field &amp; direction keys</maml:para>
@@ -2052,7 +2052,7 @@ By default the configuration file is stored in the following location:
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Get-MyITProcessModuleSettings</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="MyITProcessConfPath" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="MyITProcessConfPath">
           <maml:name>MyITProcessConfigPath</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -2060,7 +2060,7 @@ By default the configuration file is stored in the following location:
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="1" aliases="MyITProcessConfFile" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="1" aliases="MyITProcessConfFile">
           <maml:name>MyITProcessConfigFile</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -2068,7 +2068,7 @@ By default the configuration file is stored in the following location:
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>OpenConfigFile</maml:name>
           <maml:description />
           <dev:type>
@@ -2078,7 +2078,7 @@ By default the configuration file is stored in the following location:
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="1" aliases="MyITProcessConfFile" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="1" aliases="MyITProcessConfFile">
         <maml:name>MyITProcessConfigFile</maml:name>
         <maml:description>
           <maml:para>Define the name of the MyITProcess configuration file</maml:para>
@@ -2090,7 +2090,7 @@ By default the configuration file is stored in the following location:
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="0" aliases="MyITProcessConfPath" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="MyITProcessConfPath">
         <maml:name>MyITProcessConfigPath</maml:name>
         <maml:description>
           <maml:para>Define the location to store the MyITProcess configuration file</maml:para>
@@ -2102,7 +2102,7 @@ By default the configuration file is stored in the following location:
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="OpenConfFile" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="OpenConfFile">
         <maml:name>OpenConfigFile</maml:name>
         <maml:description>
           <maml:para>Opens the MyITProcess configuration file</maml:para>
@@ -2180,7 +2180,7 @@ Parameter set [ Configuration ] - The Get-MyITProcessRecommendation cmdlet invok
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Get-MyITProcessRecommendation</maml:name>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>FilterField</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -2188,7 +2188,7 @@ Parameter set [ Configuration ] - The Get-MyITProcessRecommendation cmdlet invok
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>FilterPredicate</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -2196,7 +2196,7 @@ Parameter set [ Configuration ] - The Get-MyITProcessRecommendation cmdlet invok
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>FilterCondition</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -2204,7 +2204,7 @@ Parameter set [ Configuration ] - The Get-MyITProcessRecommendation cmdlet invok
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>FilterOperator</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -2212,7 +2212,7 @@ Parameter set [ Configuration ] - The Get-MyITProcessRecommendation cmdlet invok
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>QueryFilter</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">hashtable[]</command:parameterValue>
@@ -2220,7 +2220,7 @@ Parameter set [ Configuration ] - The Get-MyITProcessRecommendation cmdlet invok
             <maml:name>System.Collections.Hashtable[]</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>SortField</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -2228,7 +2228,7 @@ Parameter set [ Configuration ] - The Get-MyITProcessRecommendation cmdlet invok
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>SortDirection</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -2236,7 +2236,7 @@ Parameter set [ Configuration ] - The Get-MyITProcessRecommendation cmdlet invok
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>SortingRule</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">hashtable[]</command:parameterValue>
@@ -2244,7 +2244,7 @@ Parameter set [ Configuration ] - The Get-MyITProcessRecommendation cmdlet invok
             <maml:name>System.Collections.Hashtable[]</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Page</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">long</command:parameterValue>
@@ -2252,7 +2252,7 @@ Parameter set [ Configuration ] - The Get-MyITProcessRecommendation cmdlet invok
             <maml:name>System.Int64</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>PageSize</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">long</command:parameterValue>
@@ -2260,14 +2260,14 @@ Parameter set [ Configuration ] - The Get-MyITProcessRecommendation cmdlet invok
             <maml:name>System.Int64</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>AllResults</maml:name>
           <maml:description />
           <dev:type>
             <maml:name>System.Management.Automation.SwitchParameter</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Raw</maml:name>
           <maml:description />
           <dev:type>
@@ -2277,7 +2277,7 @@ Parameter set [ Configuration ] - The Get-MyITProcessRecommendation cmdlet invok
       </command:syntaxItem>
       <command:syntaxItem>
         <maml:name>Get-MyITProcessRecommendation</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="Id" required="true" variableLength="false" globbing="false">
+        <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="Id">
           <maml:name>RecommendationId</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">long</command:parameterValue>
@@ -2285,7 +2285,7 @@ Parameter set [ Configuration ] - The Get-MyITProcessRecommendation cmdlet invok
             <maml:name>System.Int64</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>FilterField</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -2293,7 +2293,7 @@ Parameter set [ Configuration ] - The Get-MyITProcessRecommendation cmdlet invok
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>FilterPredicate</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -2301,7 +2301,7 @@ Parameter set [ Configuration ] - The Get-MyITProcessRecommendation cmdlet invok
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>FilterCondition</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -2309,7 +2309,7 @@ Parameter set [ Configuration ] - The Get-MyITProcessRecommendation cmdlet invok
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>FilterOperator</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -2317,7 +2317,7 @@ Parameter set [ Configuration ] - The Get-MyITProcessRecommendation cmdlet invok
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>QueryFilter</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">hashtable[]</command:parameterValue>
@@ -2325,7 +2325,7 @@ Parameter set [ Configuration ] - The Get-MyITProcessRecommendation cmdlet invok
             <maml:name>System.Collections.Hashtable[]</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>SortField</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -2333,7 +2333,7 @@ Parameter set [ Configuration ] - The Get-MyITProcessRecommendation cmdlet invok
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>SortDirection</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -2341,7 +2341,7 @@ Parameter set [ Configuration ] - The Get-MyITProcessRecommendation cmdlet invok
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>SortingRule</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">hashtable[]</command:parameterValue>
@@ -2349,7 +2349,7 @@ Parameter set [ Configuration ] - The Get-MyITProcessRecommendation cmdlet invok
             <maml:name>System.Collections.Hashtable[]</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Page</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">long</command:parameterValue>
@@ -2357,7 +2357,7 @@ Parameter set [ Configuration ] - The Get-MyITProcessRecommendation cmdlet invok
             <maml:name>System.Int64</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>PageSize</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">long</command:parameterValue>
@@ -2365,14 +2365,14 @@ Parameter set [ Configuration ] - The Get-MyITProcessRecommendation cmdlet invok
             <maml:name>System.Int64</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>AllResults</maml:name>
           <maml:description />
           <dev:type>
             <maml:name>System.Management.Automation.SwitchParameter</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Raw</maml:name>
           <maml:description />
           <dev:type>
@@ -2382,7 +2382,7 @@ Parameter set [ Configuration ] - The Get-MyITProcessRecommendation cmdlet invok
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>AllResults</maml:name>
         <maml:description>
           <maml:para>Returns all items from the endpoint by requesting every page of the results</maml:para>
@@ -2392,7 +2392,7 @@ Parameter set [ Configuration ] - The Get-MyITProcessRecommendation cmdlet invok
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>FilterCondition</maml:name>
         <maml:description>
           <maml:para>The value to compare the field with</maml:para>
@@ -2402,7 +2402,7 @@ Parameter set [ Configuration ] - The Get-MyITProcessRecommendation cmdlet invok
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>FilterField</maml:name>
         <maml:description>
           <maml:para>Filter by a field of the returned items</maml:para>
@@ -2416,7 +2416,7 @@ Parameter set [ Configuration ] - The Get-MyITProcessRecommendation cmdlet invok
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>FilterOperator</maml:name>
         <maml:description>
           <maml:para>How the filter is combined with the filters defined by -QueryFilter</maml:para>
@@ -2429,7 +2429,7 @@ Parameter set [ Configuration ] - The Get-MyITProcessRecommendation cmdlet invok
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>FilterPredicate</maml:name>
         <maml:description>
           <maml:para>The predicate (operator) used to compare the field with the condition</maml:para>
@@ -2443,7 +2443,7 @@ Parameter set [ Configuration ] - The Get-MyITProcessRecommendation cmdlet invok
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>Page</maml:name>
         <maml:description>
           <maml:para>Defines the page number to return</maml:para>
@@ -2454,7 +2454,7 @@ Parameter set [ Configuration ] - The Get-MyITProcessRecommendation cmdlet invok
           <maml:name>System.Int64</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>PageSize</maml:name>
         <maml:description>
           <maml:para>Defines the number of items to return with each page</maml:para>
@@ -2466,7 +2466,7 @@ Maximum value: 100</maml:para>
           <maml:name>System.Int64</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>QueryFilter</maml:name>
         <maml:description>
           <maml:para>One or more query filters, each filter is a hashtable with the field, predicate, condition, &amp; operator keys</maml:para>
@@ -2478,7 +2478,7 @@ Maximum value: 100</maml:para>
           <maml:name>System.Collections.Hashtable[]</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>Raw</maml:name>
         <maml:description>
           <maml:para>Returns the full API response (page, pageSize, totalCount, &amp; items) instead of only the items</maml:para>
@@ -2487,7 +2487,7 @@ Maximum value: 100</maml:para>
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="true (ByPropertyName)" position="0" aliases="Id" required="true" variableLength="false" globbing="false">
+      <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="true (ByPropertyName)" position="0" aliases="Id">
         <maml:name>RecommendationId</maml:name>
         <maml:description>
           <maml:para>Id of the recommendation</maml:para>
@@ -2497,7 +2497,7 @@ Maximum value: 100</maml:para>
           <maml:name>System.Int64</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>SortDirection</maml:name>
         <maml:description>
           <maml:para>The direction to sort the field in</maml:para>
@@ -2510,7 +2510,7 @@ Maximum value: 100</maml:para>
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>SortField</maml:name>
         <maml:description>
           <maml:para>Sort by a field of the returned items</maml:para>
@@ -2523,7 +2523,7 @@ Maximum value: 100</maml:para>
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>SortingRule</maml:name>
         <maml:description>
           <maml:para>One or more sorting rules, each rule is a hashtable with the field &amp; direction keys</maml:para>
@@ -2703,7 +2703,7 @@ Parameter set [ Overdue ] - The Get-MyITProcessReview cmdlet invokes the GET met
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Get-MyITProcessReview</maml:name>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>FilterField</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -2711,7 +2711,7 @@ Parameter set [ Overdue ] - The Get-MyITProcessReview cmdlet invokes the GET met
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>FilterPredicate</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -2719,7 +2719,7 @@ Parameter set [ Overdue ] - The Get-MyITProcessReview cmdlet invokes the GET met
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>FilterCondition</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -2727,7 +2727,7 @@ Parameter set [ Overdue ] - The Get-MyITProcessReview cmdlet invokes the GET met
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>FilterOperator</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -2735,7 +2735,7 @@ Parameter set [ Overdue ] - The Get-MyITProcessReview cmdlet invokes the GET met
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>QueryFilter</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">hashtable[]</command:parameterValue>
@@ -2743,7 +2743,7 @@ Parameter set [ Overdue ] - The Get-MyITProcessReview cmdlet invokes the GET met
             <maml:name>System.Collections.Hashtable[]</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>SortField</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -2751,7 +2751,7 @@ Parameter set [ Overdue ] - The Get-MyITProcessReview cmdlet invokes the GET met
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>SortDirection</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -2759,7 +2759,7 @@ Parameter set [ Overdue ] - The Get-MyITProcessReview cmdlet invokes the GET met
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>SortingRule</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">hashtable[]</command:parameterValue>
@@ -2767,7 +2767,7 @@ Parameter set [ Overdue ] - The Get-MyITProcessReview cmdlet invokes the GET met
             <maml:name>System.Collections.Hashtable[]</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Page</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">long</command:parameterValue>
@@ -2775,7 +2775,7 @@ Parameter set [ Overdue ] - The Get-MyITProcessReview cmdlet invokes the GET met
             <maml:name>System.Int64</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>PageSize</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">long</command:parameterValue>
@@ -2783,14 +2783,14 @@ Parameter set [ Overdue ] - The Get-MyITProcessReview cmdlet invokes the GET met
             <maml:name>System.Int64</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>AllResults</maml:name>
           <maml:description />
           <dev:type>
             <maml:name>System.Management.Automation.SwitchParameter</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Raw</maml:name>
           <maml:description />
           <dev:type>
@@ -2800,14 +2800,14 @@ Parameter set [ Overdue ] - The Get-MyITProcessReview cmdlet invokes the GET met
       </command:syntaxItem>
       <command:syntaxItem>
         <maml:name>Get-MyITProcessReview</maml:name>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="true" variableLength="false" globbing="false">
+        <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>OverdueReviews</maml:name>
           <maml:description />
           <dev:type>
             <maml:name>System.Management.Automation.SwitchParameter</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>FilterField</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -2815,7 +2815,7 @@ Parameter set [ Overdue ] - The Get-MyITProcessReview cmdlet invokes the GET met
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>FilterPredicate</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -2823,7 +2823,7 @@ Parameter set [ Overdue ] - The Get-MyITProcessReview cmdlet invokes the GET met
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>FilterCondition</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -2831,7 +2831,7 @@ Parameter set [ Overdue ] - The Get-MyITProcessReview cmdlet invokes the GET met
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>FilterOperator</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -2839,7 +2839,7 @@ Parameter set [ Overdue ] - The Get-MyITProcessReview cmdlet invokes the GET met
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>QueryFilter</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">hashtable[]</command:parameterValue>
@@ -2847,7 +2847,7 @@ Parameter set [ Overdue ] - The Get-MyITProcessReview cmdlet invokes the GET met
             <maml:name>System.Collections.Hashtable[]</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>SortField</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -2855,7 +2855,7 @@ Parameter set [ Overdue ] - The Get-MyITProcessReview cmdlet invokes the GET met
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>SortDirection</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -2863,7 +2863,7 @@ Parameter set [ Overdue ] - The Get-MyITProcessReview cmdlet invokes the GET met
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>SortingRule</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">hashtable[]</command:parameterValue>
@@ -2871,7 +2871,7 @@ Parameter set [ Overdue ] - The Get-MyITProcessReview cmdlet invokes the GET met
             <maml:name>System.Collections.Hashtable[]</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Page</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">long</command:parameterValue>
@@ -2879,7 +2879,7 @@ Parameter set [ Overdue ] - The Get-MyITProcessReview cmdlet invokes the GET met
             <maml:name>System.Int64</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>PageSize</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">long</command:parameterValue>
@@ -2887,14 +2887,14 @@ Parameter set [ Overdue ] - The Get-MyITProcessReview cmdlet invokes the GET met
             <maml:name>System.Int64</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>AllResults</maml:name>
           <maml:description />
           <dev:type>
             <maml:name>System.Management.Automation.SwitchParameter</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Raw</maml:name>
           <maml:description />
           <dev:type>
@@ -2904,7 +2904,7 @@ Parameter set [ Overdue ] - The Get-MyITProcessReview cmdlet invokes the GET met
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>AllResults</maml:name>
         <maml:description>
           <maml:para>Returns all items from the endpoint by requesting every page of the results</maml:para>
@@ -2914,7 +2914,7 @@ Parameter set [ Overdue ] - The Get-MyITProcessReview cmdlet invokes the GET met
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>FilterCondition</maml:name>
         <maml:description>
           <maml:para>The value to compare the field with</maml:para>
@@ -2924,7 +2924,7 @@ Parameter set [ Overdue ] - The Get-MyITProcessReview cmdlet invokes the GET met
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>FilterField</maml:name>
         <maml:description>
           <maml:para>Filter by a field of the returned items</maml:para>
@@ -2938,7 +2938,7 @@ Parameter set [ Overdue ] - The Get-MyITProcessReview cmdlet invokes the GET met
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>FilterOperator</maml:name>
         <maml:description>
           <maml:para>How the filter is combined with the filters defined by -QueryFilter</maml:para>
@@ -2951,7 +2951,7 @@ Parameter set [ Overdue ] - The Get-MyITProcessReview cmdlet invokes the GET met
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>FilterPredicate</maml:name>
         <maml:description>
           <maml:para>The predicate (operator) used to compare the field with the condition</maml:para>
@@ -2965,7 +2965,7 @@ Parameter set [ Overdue ] - The Get-MyITProcessReview cmdlet invokes the GET met
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="true" variableLength="false" globbing="false">
+      <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>OverdueReviews</maml:name>
         <maml:description>
           <maml:para>Returns the categories that are up for review (overdue) instead of the reviews</maml:para>
@@ -2974,7 +2974,7 @@ Parameter set [ Overdue ] - The Get-MyITProcessReview cmdlet invokes the GET met
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>Page</maml:name>
         <maml:description>
           <maml:para>Defines the page number to return</maml:para>
@@ -2985,7 +2985,7 @@ Parameter set [ Overdue ] - The Get-MyITProcessReview cmdlet invokes the GET met
           <maml:name>System.Int64</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>PageSize</maml:name>
         <maml:description>
           <maml:para>Defines the number of items to return with each page</maml:para>
@@ -2997,7 +2997,7 @@ Maximum value: 100</maml:para>
           <maml:name>System.Int64</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>QueryFilter</maml:name>
         <maml:description>
           <maml:para>One or more query filters, each filter is a hashtable with the field, predicate, condition, &amp; operator keys</maml:para>
@@ -3009,7 +3009,7 @@ Maximum value: 100</maml:para>
           <maml:name>System.Collections.Hashtable[]</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>Raw</maml:name>
         <maml:description>
           <maml:para>Returns the full API response (page, pageSize, totalCount, &amp; items) instead of only the items</maml:para>
@@ -3018,7 +3018,7 @@ Maximum value: 100</maml:para>
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>SortDirection</maml:name>
         <maml:description>
           <maml:para>The direction to sort the field in</maml:para>
@@ -3031,7 +3031,7 @@ Maximum value: 100</maml:para>
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>SortField</maml:name>
         <maml:description>
           <maml:para>Sort by a field of the returned items</maml:para>
@@ -3044,7 +3044,7 @@ Maximum value: 100</maml:para>
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>SortingRule</maml:name>
         <maml:description>
           <maml:para>One or more sorting rules, each rule is a hashtable with the field &amp; direction keys</maml:para>
@@ -3225,7 +3225,7 @@ This is an internal helper function that is used by all public functions</maml:p
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Get-MyITProcessUriParameter</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+        <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>BoundParameter</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">hashtable</command:parameterValue>
@@ -3233,7 +3233,7 @@ This is an internal helper function that is used by all public functions</maml:p
             <maml:name>System.Collections.Hashtable</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="1" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="1" aliases="none">
           <maml:name>Exclude</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string[]</command:parameterValue>
@@ -3241,7 +3241,7 @@ This is an internal helper function that is used by all public functions</maml:p
             <maml:name>System.String[]</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="2" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="2" aliases="none">
           <maml:name>NameMap</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">hashtable</command:parameterValue>
@@ -3252,7 +3252,7 @@ This is an internal helper function that is used by all public functions</maml:p
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="0" aliases="none" required="true" variableLength="false" globbing="false">
+      <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
         <maml:name>BoundParameter</maml:name>
         <maml:description>
           <maml:para>The $PSBoundParameters hashtable of the calling function</maml:para>
@@ -3262,7 +3262,7 @@ This is an internal helper function that is used by all public functions</maml:p
           <maml:name>System.Collections.Hashtable</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="1" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="1" aliases="none">
         <maml:name>Exclude</maml:name>
         <maml:description>
           <maml:para>Names of parameters that are not query string parameters</maml:para>
@@ -3272,7 +3272,7 @@ This is an internal helper function that is used by all public functions</maml:p
           <maml:name>System.String[]</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="2" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="2" aliases="none">
         <maml:name>NameMap</maml:name>
         <maml:description>
           <maml:para>Hashtable that maps a PowerShell parameter name to the API parameter name</maml:para>
@@ -3352,7 +3352,7 @@ Get-MyITProcessUriParameter -BoundParameter @{ FilterField = 'name'; FilterPredi
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Get-MyITProcessUser</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>FilterField</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -3360,7 +3360,7 @@ Get-MyITProcessUriParameter -BoundParameter @{ FilterField = 'name'; FilterPredi
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="1" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="1" aliases="none">
           <maml:name>FilterPredicate</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -3368,7 +3368,7 @@ Get-MyITProcessUriParameter -BoundParameter @{ FilterField = 'name'; FilterPredi
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="2" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="2" aliases="none">
           <maml:name>FilterCondition</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -3376,7 +3376,7 @@ Get-MyITProcessUriParameter -BoundParameter @{ FilterField = 'name'; FilterPredi
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="3" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="3" aliases="none">
           <maml:name>FilterOperator</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -3384,7 +3384,7 @@ Get-MyITProcessUriParameter -BoundParameter @{ FilterField = 'name'; FilterPredi
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="4" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="4" aliases="none">
           <maml:name>QueryFilter</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">hashtable[]</command:parameterValue>
@@ -3392,7 +3392,7 @@ Get-MyITProcessUriParameter -BoundParameter @{ FilterField = 'name'; FilterPredi
             <maml:name>System.Collections.Hashtable[]</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="5" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="5" aliases="none">
           <maml:name>SortField</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -3400,7 +3400,7 @@ Get-MyITProcessUriParameter -BoundParameter @{ FilterField = 'name'; FilterPredi
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="6" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="6" aliases="none">
           <maml:name>SortDirection</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -3408,7 +3408,7 @@ Get-MyITProcessUriParameter -BoundParameter @{ FilterField = 'name'; FilterPredi
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="7" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="7" aliases="none">
           <maml:name>SortingRule</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">hashtable[]</command:parameterValue>
@@ -3416,7 +3416,7 @@ Get-MyITProcessUriParameter -BoundParameter @{ FilterField = 'name'; FilterPredi
             <maml:name>System.Collections.Hashtable[]</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="8" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="8" aliases="none">
           <maml:name>Page</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">long</command:parameterValue>
@@ -3424,7 +3424,7 @@ Get-MyITProcessUriParameter -BoundParameter @{ FilterField = 'name'; FilterPredi
             <maml:name>System.Int64</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="9" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="9" aliases="none">
           <maml:name>PageSize</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">long</command:parameterValue>
@@ -3432,14 +3432,14 @@ Get-MyITProcessUriParameter -BoundParameter @{ FilterField = 'name'; FilterPredi
             <maml:name>System.Int64</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>AllResults</maml:name>
           <maml:description />
           <dev:type>
             <maml:name>System.Management.Automation.SwitchParameter</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Raw</maml:name>
           <maml:description />
           <dev:type>
@@ -3449,7 +3449,7 @@ Get-MyITProcessUriParameter -BoundParameter @{ FilterField = 'name'; FilterPredi
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>AllResults</maml:name>
         <maml:description>
           <maml:para>Returns all items from the endpoint by requesting every page of the results</maml:para>
@@ -3459,7 +3459,7 @@ Get-MyITProcessUriParameter -BoundParameter @{ FilterField = 'name'; FilterPredi
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="2" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="2" aliases="none">
         <maml:name>FilterCondition</maml:name>
         <maml:description>
           <maml:para>The value to compare the field with</maml:para>
@@ -3469,7 +3469,7 @@ Get-MyITProcessUriParameter -BoundParameter @{ FilterField = 'name'; FilterPredi
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
         <maml:name>FilterField</maml:name>
         <maml:description>
           <maml:para>Filter by a field of the returned items</maml:para>
@@ -3483,7 +3483,7 @@ Get-MyITProcessUriParameter -BoundParameter @{ FilterField = 'name'; FilterPredi
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="3" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="3" aliases="none">
         <maml:name>FilterOperator</maml:name>
         <maml:description>
           <maml:para>How the filter is combined with the filters defined by -QueryFilter</maml:para>
@@ -3496,7 +3496,7 @@ Get-MyITProcessUriParameter -BoundParameter @{ FilterField = 'name'; FilterPredi
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="1" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="1" aliases="none">
         <maml:name>FilterPredicate</maml:name>
         <maml:description>
           <maml:para>The predicate (operator) used to compare the field with the condition</maml:para>
@@ -3510,7 +3510,7 @@ Get-MyITProcessUriParameter -BoundParameter @{ FilterField = 'name'; FilterPredi
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="8" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="8" aliases="none">
         <maml:name>Page</maml:name>
         <maml:description>
           <maml:para>Defines the page number to return</maml:para>
@@ -3521,7 +3521,7 @@ Get-MyITProcessUriParameter -BoundParameter @{ FilterField = 'name'; FilterPredi
           <maml:name>System.Int64</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="9" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="9" aliases="none">
         <maml:name>PageSize</maml:name>
         <maml:description>
           <maml:para>Defines the number of items to return with each page</maml:para>
@@ -3533,7 +3533,7 @@ Maximum value: 100</maml:para>
           <maml:name>System.Int64</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="4" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="4" aliases="none">
         <maml:name>QueryFilter</maml:name>
         <maml:description>
           <maml:para>One or more query filters, each filter is a hashtable with the field, predicate, condition, &amp; operator keys</maml:para>
@@ -3545,7 +3545,7 @@ Maximum value: 100</maml:para>
           <maml:name>System.Collections.Hashtable[]</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>Raw</maml:name>
         <maml:description>
           <maml:para>Returns the full API response (page, pageSize, totalCount, &amp; items) instead of only the items</maml:para>
@@ -3554,7 +3554,7 @@ Maximum value: 100</maml:para>
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="6" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="6" aliases="none">
         <maml:name>SortDirection</maml:name>
         <maml:description>
           <maml:para>The direction to sort the field in</maml:para>
@@ -3567,7 +3567,7 @@ Maximum value: 100</maml:para>
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="5" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="5" aliases="none">
         <maml:name>SortField</maml:name>
         <maml:description>
           <maml:para>Sort by a field of the returned items</maml:para>
@@ -3580,7 +3580,7 @@ Maximum value: 100</maml:para>
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="7" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="7" aliases="none">
         <maml:name>SortingRule</maml:name>
         <maml:description>
           <maml:para>One or more sorting rules, each rule is a hashtable with the field &amp; direction keys</maml:para>
@@ -3697,7 +3697,7 @@ When no base URI is defined the default base URI (https://reporting.live.myitpro
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Import-MyITProcessModuleSettings</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="MyITProcessConfPath" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="MyITProcessConfPath">
           <maml:name>MyITProcessConfigPath</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -3705,7 +3705,7 @@ When no base URI is defined the default base URI (https://reporting.live.myitpro
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="1" aliases="MyITProcessConfFile" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="1" aliases="MyITProcessConfFile">
           <maml:name>MyITProcessConfigFile</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -3716,7 +3716,7 @@ When no base URI is defined the default base URI (https://reporting.live.myitpro
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="1" aliases="MyITProcessConfFile" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="1" aliases="MyITProcessConfFile">
         <maml:name>MyITProcessConfigFile</maml:name>
         <maml:description>
           <maml:para>Define the name of the MyITProcess configuration file</maml:para>
@@ -3728,7 +3728,7 @@ When no base URI is defined the default base URI (https://reporting.live.myitpro
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="0" aliases="MyITProcessConfPath" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="MyITProcessConfPath">
         <maml:name>MyITProcessConfigPath</maml:name>
         <maml:description>
           <maml:para>Define the location to store the MyITProcess configuration file</maml:para>
@@ -3819,7 +3819,7 @@ MyITProcess allows 50 requests per minute, a rate limited (429) GET request is r
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Invoke-MyITProcessRequest</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>Method</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -3827,7 +3827,7 @@ MyITProcess allows 50 requests per minute, a rate limited (429) GET request is r
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="1" aliases="none" required="true" variableLength="false" globbing="false">
+        <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="false" position="1" aliases="none">
           <maml:name>ResourceURI</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -3835,7 +3835,7 @@ MyITProcess allows 50 requests per minute, a rate limited (429) GET request is r
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="2" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="2" aliases="none">
           <maml:name>UriFilter</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">hashtable</command:parameterValue>
@@ -3843,7 +3843,7 @@ MyITProcess allows 50 requests per minute, a rate limited (429) GET request is r
             <maml:name>System.Collections.Hashtable</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="3" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="3" aliases="none">
           <maml:name>MultiValueParameter</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string[]</command:parameterValue>
@@ -3851,7 +3851,7 @@ MyITProcess allows 50 requests per minute, a rate limited (429) GET request is r
             <maml:name>System.String[]</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="4" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="4" aliases="none">
           <maml:name>Headers</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">hashtable</command:parameterValue>
@@ -3859,7 +3859,7 @@ MyITProcess allows 50 requests per minute, a rate limited (429) GET request is r
             <maml:name>System.Collections.Hashtable</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="5" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="5" aliases="none">
           <maml:name>Data</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">Object</command:parameterValue>
@@ -3867,7 +3867,7 @@ MyITProcess allows 50 requests per minute, a rate limited (429) GET request is r
             <maml:name>System.Object</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="6" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="6" aliases="none">
           <maml:name>OutFile</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -3875,14 +3875,14 @@ MyITProcess allows 50 requests per minute, a rate limited (429) GET request is r
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>AllResults</maml:name>
           <maml:description />
           <dev:type>
             <maml:name>System.Management.Automation.SwitchParameter</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Raw</maml:name>
           <maml:description />
           <dev:type>
@@ -3892,7 +3892,7 @@ MyITProcess allows 50 requests per minute, a rate limited (429) GET request is r
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>AllResults</maml:name>
         <maml:description>
           <maml:para>Returns all items from an endpoint by requesting every page (page &amp; pageSize) of the results</maml:para>
@@ -3903,7 +3903,7 @@ MyITProcess allows 50 requests per minute, a rate limited (429) GET request is r
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="5" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="5" aliases="none">
         <maml:name>Data</maml:name>
         <maml:description>
           <maml:para>Optional object to send as the JSON request body</maml:para>
@@ -3914,7 +3914,7 @@ MyITProcess allows 50 requests per minute, a rate limited (429) GET request is r
           <maml:name>System.Object</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="4" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="4" aliases="none">
         <maml:name>Headers</maml:name>
         <maml:description>
           <maml:para>Hashtable of additional request headers</maml:para>
@@ -3925,7 +3925,7 @@ MyITProcess allows 50 requests per minute, a rate limited (429) GET request is r
           <maml:name>System.Collections.Hashtable</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
         <maml:name>Method</maml:name>
         <maml:description>
           <maml:para>Defines the type of API method to use</maml:para>
@@ -3937,7 +3937,7 @@ MyITProcess allows 50 requests per minute, a rate limited (429) GET request is r
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="3" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="3" aliases="none">
         <maml:name>MultiValueParameter</maml:name>
         <maml:description>
           <maml:para>Defines the names of the UriFilter keys that must be sent as repeated
@@ -3948,7 +3948,7 @@ key\value pairs instead of a comma separated list</maml:para>
           <maml:name>System.String[]</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="6" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="6" aliases="none">
         <maml:name>OutFile</maml:name>
         <maml:description>
           <maml:para>Saves the response to the defined file instead of returning it, used by endpoints that
@@ -3960,7 +3960,7 @@ return binary data such as screenshots</maml:para>
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>Raw</maml:name>
         <maml:description>
           <maml:para>Returns the full API response object (page, pageSize, totalCount, &amp; items) instead of only the items</maml:para>
@@ -3969,7 +3969,7 @@ return binary data such as screenshots</maml:para>
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="1" aliases="none" required="true" variableLength="false" globbing="false">
+      <command:parameter required="true" variableLength="false" globbing="false" pipelineInput="false" position="1" aliases="none">
         <maml:name>ResourceURI</maml:name>
         <maml:description>
           <maml:para>Defines the resource uri (url) path to use when creating the API call</maml:para>
@@ -3980,7 +3980,7 @@ return binary data such as screenshots</maml:para>
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="2" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="2" aliases="none">
         <maml:name>UriFilter</maml:name>
         <maml:description>
           <maml:para>Hashtable of query string parameters to append to the resource uri</maml:para>
@@ -4067,14 +4067,14 @@ from the global variable</maml:para>
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Remove-MyITProcessAPIKey</maml:name>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>WhatIf</maml:name>
           <maml:description />
           <dev:type>
             <maml:name>System.Management.Automation.SwitchParameter</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Confirm</maml:name>
           <maml:description />
           <dev:type>
@@ -4084,7 +4084,7 @@ from the global variable</maml:para>
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="cf" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="cf">
         <maml:name>Confirm</maml:name>
         <maml:description>
           <maml:para>Prompts you for confirmation before running the cmdlet.</maml:para>
@@ -4093,7 +4093,7 @@ from the global variable</maml:para>
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="wi" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="wi">
         <maml:name>WhatIf</maml:name>
         <maml:description>
           <maml:para>Runs the command in a mode that only reports what would happen without performing the actions.</maml:para>
@@ -4151,14 +4151,14 @@ the global variable</maml:para>
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Remove-MyITProcessBaseURI</maml:name>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>WhatIf</maml:name>
           <maml:description />
           <dev:type>
             <maml:name>System.Management.Automation.SwitchParameter</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Confirm</maml:name>
           <maml:description />
           <dev:type>
@@ -4168,7 +4168,7 @@ the global variable</maml:para>
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="cf" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="cf">
         <maml:name>Confirm</maml:name>
         <maml:description>
           <maml:para>Prompts you for confirmation before running the cmdlet.</maml:para>
@@ -4177,7 +4177,7 @@ the global variable</maml:para>
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="wi" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="wi">
         <maml:name>WhatIf</maml:name>
         <maml:description>
           <maml:para>Runs the command in a mode that only reports what would happen without performing the actions.</maml:para>
@@ -4238,7 +4238,7 @@ By default configuration files are stored in the following location and will be 
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Remove-MyITProcessModuleSettings</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="MyITProcessConfPath" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="MyITProcessConfPath">
           <maml:name>MyITProcessConfigPath</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -4246,21 +4246,21 @@ By default configuration files are stored in the following location and will be 
             <maml:name>System.String</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>AndVariables</maml:name>
           <maml:description />
           <dev:type>
             <maml:name>System.Management.Automation.SwitchParameter</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>WhatIf</maml:name>
           <maml:description />
           <dev:type>
             <maml:name>System.Management.Automation.SwitchParameter</maml:name>
           </dev:type>
         </command:parameter>
-        <command:parameter pipelineInput="false" position="named" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="named" aliases="none">
           <maml:name>Confirm</maml:name>
           <maml:description />
           <dev:type>
@@ -4270,7 +4270,7 @@ By default configuration files are stored in the following location and will be 
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="false" position="Named" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="none">
         <maml:name>AndVariables</maml:name>
         <maml:description>
           <maml:para>Define if sensitive MyITProcess variables should be removed as well</maml:para>
@@ -4280,7 +4280,7 @@ By default configuration files are stored in the following location and will be 
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="cf" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="cf">
         <maml:name>Confirm</maml:name>
         <maml:description>
           <maml:para>Prompts you for confirmation before running the cmdlet.</maml:para>
@@ -4289,7 +4289,7 @@ By default configuration files are stored in the following location and will be 
           <maml:name>System.Management.Automation.SwitchParameter</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="0" aliases="MyITProcessConfPath" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="MyITProcessConfPath">
         <maml:name>MyITProcessConfigPath</maml:name>
         <maml:description>
           <maml:para>Define the location of the MyITProcess configuration folder</maml:para>
@@ -4301,7 +4301,7 @@ By default configuration files are stored in the following location and will be 
           <maml:name>System.String</maml:name>
         </dev:type>
       </command:parameter>
-      <command:parameter pipelineInput="false" position="Named" aliases="wi" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="Named" aliases="wi">
         <maml:name>WhatIf</maml:name>
         <maml:description>
           <maml:para>Runs the command in a mode that only reports what would happen without performing the actions.</maml:para>
@@ -4388,7 +4388,7 @@ the API key was not accepted</maml:para>
     <command:syntax>
       <command:syntaxItem>
         <maml:name>Test-MyITProcessAPIKey</maml:name>
-        <command:parameter pipelineInput="false" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+        <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="false" position="0" aliases="none">
           <maml:name>BaseUri</maml:name>
           <maml:description />
           <command:parameterValue required="true" variableLength="false">string</command:parameterValue>
@@ -4399,7 +4399,7 @@ the API key was not accepted</maml:para>
       </command:syntaxItem>
     </command:syntax>
     <command:parameters>
-      <command:parameter pipelineInput="true (ByValue)" position="0" aliases="none" required="false" variableLength="false" globbing="false">
+      <command:parameter required="false" variableLength="false" globbing="false" pipelineInput="true (ByValue)" position="0" aliases="none">
         <maml:name>BaseUri</maml:name>
         <maml:description>
           <maml:para>Define the base URI for the MyITProcess API connection
