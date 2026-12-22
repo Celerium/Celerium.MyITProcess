@@ -62,14 +62,20 @@ function Remove-MyITProcessModuleSettings {
 
         if(Test-Path $MyITProcessConfigPath)  {
 
-            Remove-Item -Path $MyITProcessConfigPath -Recurse -Force -WhatIf:$WhatIfPreference
+            if ($PSCmdlet.ShouldProcess($MyITProcessConfigPath, 'Remove the Celerium.MyITProcess configuration folder')) {
 
-            If ($AndVariables) {
-                Remove-MyITProcessAPIKey
-                Remove-MyITProcessBaseURI
-            }
+                try {
+                    Remove-Item -Path $MyITProcessConfigPath -Recurse -Force -ErrorAction Stop
+                }
+                catch {
+                    Write-Error "The Celerium.MyITProcess configuration folder could not be removed from [ $MyITProcessConfigPath ]: $($_.Exception.Message)"
+                    return
+                }
 
-            if ($WhatIfPreference -eq $false) {
+                if ($AndVariables) {
+                    Remove-MyITProcessAPIKey
+                    Remove-MyITProcessBaseURI
+                }
 
                 if (!(Test-Path $MyITProcessConfigPath)) {
                     Write-Output "The Celerium.MyITProcess configuration folder has been removed successfully from [ $MyITProcessConfigPath ]"

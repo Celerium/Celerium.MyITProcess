@@ -189,7 +189,7 @@ The module is built from the files in this repository with the scripts in the [b
 |Script                        |Description                                                                                                  |
 |------------------------------|-------------------------------------------------------------------------------------------------------------|
 |Install-Prerequisites.ps1     |Installs the latest ModuleBuilder, Pester, Microsoft.PowerShell.PlatyPS, PSScriptAnalyzer, & powershell-yaml |
-|New-PublicFunctions.ps1       |(PowerShell 7+) Regenerates every public function, the manifest entries, & `docs/endpoints.csv` from the spec|
+|New-Command.ps1       |(PowerShell 7+) Regenerates every public function, the manifest entries, & `docs/endpoints.csv` from the spec|
 |Get-MyITProcessSpec.ps1       |(PowerShell 7+) Downloads the online spec (YAML) & saves it as `docs/MyITProcess-<version>.json`             |
 |Compare-MyITProcessSpec.ps1   |Compares the newest local spec in `docs` with the online spec & optionally updates it                         |
 |Invoke-ModuleBuild.ps1        |Builds the module & the spec into `build/Celerium.MyITProcess/<version>`                                     |
@@ -205,7 +205,7 @@ The scripts never delete files. Public functions that are no longer generated ar
 ./build/Invoke-PesterTests.ps1 -Version 2.0.0 -BuildTarget built
 ```
 
-To support a newer version of the API, run `./build/Compare-MyITProcessSpec.ps1` to see what changed in the online spec compared with the newest spec in `docs`. Run `./build/Get-MyITProcessSpec.ps1` to download the online spec as `docs/MyITProcess-<version>.json` (a different file with the same name is first copied to `build/Archive`), then run `./build/New-PublicFunctions.ps1`. The function names of the endpoints are defined in the `$FunctionNameMap` table of `New-PublicFunctions.ps1`.
+To support a newer version of the API, run `./build/Compare-MyITProcessSpec.ps1` to see what changed in the online spec compared with the newest spec in `docs`. Run `./build/Get-MyITProcessSpec.ps1` to download the online spec as `docs/MyITProcess-<version>.json` (a different file with the same name is first copied to `build/Archive`), then run `./build/New-Command.ps1`. The function names of the endpoints are defined in the `$FunctionNameMap` table of `New-Command.ps1`.
 
 **Live tests** make real, read-only GET requests (about 15, MyITProcess allows 50 per minute). They are excluded unless the following environment variable is set and the `Live` tag is included:
 
