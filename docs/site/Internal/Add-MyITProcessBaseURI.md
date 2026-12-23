@@ -21,13 +21,13 @@ Sets the base URI for the MyITProcess API connection
 ### CustomUri (Default)
 
 ```
-Add-MyITProcessBaseURI [[-BaseURI] <string>]
+Add-MyITProcessBaseURI [[-BaseURI] <string>] [<CommonParameters>]
 ```
 
 ### DataCenter
 
 ```
-Add-MyITProcessBaseURI -DataCenter <string>
+Add-MyITProcessBaseURI -DataCenter <string> [<CommonParameters>]
 ```
 
 ## ALIASES

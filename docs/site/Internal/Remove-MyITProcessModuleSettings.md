@@ -22,7 +22,7 @@ Removes the stored MyITProcess configuration folder
 
 ```
 Remove-MyITProcessModuleSettings [[-MyITProcessConfigPath] <string>] [-AndVariables] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -23,7 +23,7 @@ Makes an API request to the MyITProcess API
 ```
 Invoke-MyITProcessRequest [[-Method] <string>] [-ResourceURI] <string> [[-UriFilter] <hashtable>]
  [[-MultiValueParameter] <string[]>] [[-Headers] <hashtable>] [[-Data] <Object>]
- [[-OutFile] <string>] [-AllResults] [-Raw]
+ [[-OutFile] <string>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

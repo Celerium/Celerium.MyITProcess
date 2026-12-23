@@ -24,7 +24,7 @@ Returns list of all active reviews / Returns list of categories up for review
 Get-MyITProcessReview [-FilterField <string>] [-FilterPredicate <string>]
  [-FilterCondition <string>] [-FilterOperator <string>] [-QueryFilter <hashtable[]>]
  [-SortField <string>] [-SortDirection <string>] [-SortingRule <hashtable[]>] [-Page <long>]
- [-PageSize <long>] [-AllResults] [-Raw]
+ [-PageSize <long>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ### Overdue
@@ -33,7 +33,7 @@ Get-MyITProcessReview [-FilterField <string>] [-FilterPredicate <string>]
 Get-MyITProcessReview -OverdueReviews [-FilterField <string>] [-FilterPredicate <string>]
  [-FilterCondition <string>] [-FilterOperator <string>] [-QueryFilter <hashtable[]>]
  [-SortField <string>] [-SortDirection <string>] [-SortingRule <hashtable[]>] [-Page <long>]
- [-PageSize <long>] [-AllResults] [-Raw]
+ [-PageSize <long>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

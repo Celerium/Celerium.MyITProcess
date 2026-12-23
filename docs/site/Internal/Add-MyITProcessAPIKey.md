@@ -21,13 +21,13 @@ Sets the API key used to authenticate all API calls
 ### AsPlainText (Default)
 
 ```
-Add-MyITProcessAPIKey [[-ApiKey] <string>]
+Add-MyITProcessAPIKey [[-ApiKey] <string>] [<CommonParameters>]
 ```
 
 ### AsSecureString
 
 ```
-Add-MyITProcessAPIKey -ApiKeySecureString <securestring>
+Add-MyITProcessAPIKey -ApiKeySecureString <securestring> [<CommonParameters>]
 ```
 
 ## ALIASES

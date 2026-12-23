@@ -21,7 +21,7 @@ Removes the MyITProcess base URI global variable
 ### Destroy (Default)
 
 ```
-Remove-MyITProcessBaseURI [-WhatIf] [-Confirm]
+Remove-MyITProcessBaseURI [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

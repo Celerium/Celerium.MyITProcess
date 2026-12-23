@@ -22,7 +22,7 @@ Gets the saved MyITProcess configuration settings
 
 ```
 Get-MyITProcessModuleSettings [[-MyITProcessConfigPath] <string>]
- [[-MyITProcessConfigFile] <string>] [-OpenConfigFile]
+ [[-MyITProcessConfigFile] <string>] [-OpenConfigFile] [<CommonParameters>]
 ```
 
 ## ALIASES

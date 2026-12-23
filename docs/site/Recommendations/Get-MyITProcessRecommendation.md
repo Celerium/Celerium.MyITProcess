@@ -24,7 +24,7 @@ Returns list of all recommendations / Returns list of recommendation's configura
 Get-MyITProcessRecommendation [-FilterField <string>] [-FilterPredicate <string>]
  [-FilterCondition <string>] [-FilterOperator <string>] [-QueryFilter <hashtable[]>]
  [-SortField <string>] [-SortDirection <string>] [-SortingRule <hashtable[]>] [-Page <long>]
- [-PageSize <long>] [-AllResults] [-Raw]
+ [-PageSize <long>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ### Configuration
@@ -34,6 +34,7 @@ Get-MyITProcessRecommendation [-RecommendationId] <long> [-FilterField <string>]
  [-FilterPredicate <string>] [-FilterCondition <string>] [-FilterOperator <string>]
  [-QueryFilter <hashtable[]>] [-SortField <string>] [-SortDirection <string>]
  [-SortingRule <hashtable[]>] [-Page <long>] [-PageSize <long>] [-AllResults] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

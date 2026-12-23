@@ -24,7 +24,7 @@ Returns list of all findings
 Get-MyITProcessFinding [[-FilterField] <string>] [[-FilterPredicate] <string>]
  [[-FilterCondition] <string>] [[-FilterOperator] <string>] [[-QueryFilter] <hashtable[]>]
  [[-SortField] <string>] [[-SortDirection] <string>] [[-SortingRule] <hashtable[]>] [[-Page] <long>]
- [[-PageSize] <long>] [-AllResults] [-Raw]
+ [[-PageSize] <long>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

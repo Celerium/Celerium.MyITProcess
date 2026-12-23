@@ -22,7 +22,7 @@ Imports the MyITProcess BaseURI, API, & JSON configuration information to the cu
 
 ```
 Import-MyITProcessModuleSettings [[-MyITProcessConfigPath] <string>]
- [[-MyITProcessConfigFile] <string>]
+ [[-MyITProcessConfigFile] <string>] [<CommonParameters>]
 ```
 
 ## ALIASES

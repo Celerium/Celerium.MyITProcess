@@ -21,7 +21,7 @@ Removes the API key from the global variable
 ### Destroy (Default)
 
 ```
-Remove-MyITProcessAPIKey [-WhatIf] [-Confirm]
+Remove-MyITProcessAPIKey [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

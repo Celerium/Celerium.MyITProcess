@@ -21,7 +21,7 @@ Shows the MyITProcess base URI
 ### Index (Default)
 
 ```
-Get-MyITProcessBaseURI [-AndApiUri]
+Get-MyITProcessBaseURI [-AndApiUri] [<CommonParameters>]
 ```
 
 ## ALIASES

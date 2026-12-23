@@ -21,7 +21,7 @@ Test the MyITProcess API key
 ### Test (Default)
 
 ```
-Test-MyITProcessAPIKey [[-BaseUri] <string>]
+Test-MyITProcessAPIKey [[-BaseUri] <string>] [<CommonParameters>]
 ```
 
 ## ALIASES

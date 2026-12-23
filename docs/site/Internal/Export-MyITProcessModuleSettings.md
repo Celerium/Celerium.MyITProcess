@@ -22,7 +22,7 @@ Exports the MyITProcess BaseURI, API, & JSON configuration information to file
 
 ```
 Export-MyITProcessModuleSettings [[-MyITProcessConfigPath] <string>]
- [[-MyITProcessConfigFile] <string>]
+ [[-MyITProcessConfigFile] <string>] [<CommonParameters>]
 ```
 
 ## ALIASES

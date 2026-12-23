@@ -21,7 +21,7 @@ Gets the MyITProcess API key
 ### Index (Default)
 
 ```
-Get-MyITProcessAPIKey [-AsPlainText]
+Get-MyITProcessAPIKey [-AsPlainText] [<CommonParameters>]
 ```
 
 ## ALIASES
